@@ -1,0 +1,15 @@
+{
+    "app_name": "PMFlow",
+    "app_id": "33620",
+    "app_key": "131d11319acdf2f8cd2b87a265276b40",
+    "app_secret": "XtfiZoRbTDBu14qgt4HkMKh7qbbyjzGz",
+    "api_base": "http://apiin.im.baidu.com",
+    "pm_user_id": "yuhuiyan",
+    "icafe_space": "netdisk-DI",
+    "overdue_days": 3,
+    "daily_summary_cron": "6 10 * * 1-5",
+    "overdue_check_cron": "3 14 * * 1-5",
+    "biweekly_cron": "0 10 1,15 * *",
+    "weekly_review_cron": "0 18 * * 2",
+    "weekly_agenda_cron": "0 11 * * 1"
+}

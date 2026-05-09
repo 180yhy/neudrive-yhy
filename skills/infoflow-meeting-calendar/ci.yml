@@ -1,0 +1,51 @@
+Global:
+  version: "2.0"
+  group_email: luomanzhen@baidu.com
+
+Default:
+  profile: [prod]
+
+Profiles:
+  - profile:
+    name: dev
+    mode: AGENT
+    environment:
+      image: DECK_STD_CENTOS7
+      tools:
+        - python: 3.12.0
+    build:
+      command: |
+        mkdir -p output/sup_ai
+        cp -r bi output/sup_ai/
+        cp main.py output/sup_ai/main.py
+        cp start.sh output/start.sh
+        cp run.sh output/sup_ai/run.sh
+        sed '/^--/d; /^#/d' requirements.txt > output/sup_ai/deps.txt
+        echo "dev" > output/sup_ai/.env_profile
+        tar -C output -czvf output/biqa-service.tar.gz start.sh sup_ai
+        rm -rf output/sup_ai output/start.sh
+        ls -la output/
+    artifacts:
+      release: true
+
+  - profile:
+    name: prod
+    mode: AGENT
+    environment:
+      image: DECK_STD_CENTOS7
+      tools:
+        - python: 3.12.0
+    build:
+      command: |
+        mkdir -p output/sup_ai
+        cp -r bi output/sup_ai/
+        cp main.py output/sup_ai/main.py
+        cp start.sh output/start.sh
+        cp run.sh output/sup_ai/run.sh
+        sed '/^--/d; /^#/d' requirements.txt > output/sup_ai/deps.txt
+        echo "prod" > output/sup_ai/.env_profile
+        tar -C output -czvf output/biqa-service.tar.gz start.sh sup_ai
+        rm -rf output/sup_ai output/start.sh
+        ls -la output/
+    artifacts:
+      release: true

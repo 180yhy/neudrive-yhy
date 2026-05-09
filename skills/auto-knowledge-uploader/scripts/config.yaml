@@ -1,0 +1,47 @@
+# Auto Knowledge Uploader 配置文件
+
+defaults:
+  # 默认父目录（不指定时使用）
+  default_parent_dir: ""
+  
+  # 是否自动创建父目录
+  auto_create_parent: true
+  
+  # 上传历史记录数
+  history_limit: 50
+  
+  # 批量上传并发数
+  batch_concurrency: 3
+  
+  # 重试次数
+  retry_count: 3
+  
+  # 请求超时时间（秒）
+  request_timeout: 30
+
+# 认证配置
+auth:
+  # 优先使用个人 Token
+  use_token: true
+  
+  # Token 文件路径
+  token_file: "~/.comate/login"
+  
+  # 数字员工认证（降级方案）
+  digital_auth:
+    ak: ""
+    sk: ""
+
+# 日志配置
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR
+  level: "INFO"
+  
+  # 日志文件路径
+  file: "~/.openclaw/skills/auto-knowledge-uploader/upload.log"
+  
+  # 最大日志文件大小（MB）
+  max_size: 10
+  
+  # 保留日志文件数量
+  backup_count: 5

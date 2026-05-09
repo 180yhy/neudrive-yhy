@@ -1,0 +1,36 @@
+{
+  "version": "neudrive.local_platform_preview/v1",
+  "platform": "codex",
+  "mode": "agent",
+  "saved_at": "2026-05-09T03:09:45Z",
+  "preview": {
+    "platform": "codex",
+    "display_name": "Codex CLI",
+    "mode": "agent",
+    "started_at": "2026-05-09T03:09:45Z",
+    "completed_at": "2026-05-09T03:09:45Z",
+    "duration_ms": 236,
+    "categories": [
+      {
+        "name": "bundles",
+        "discovered": 2,
+        "importable": 2,
+        "archived": 0,
+        "blocked": 0
+      },
+      {
+        "name": "agent_artifacts",
+        "discovered": 124,
+        "importable": 0,
+        "archived": 124,
+        "blocked": 0
+      }
+    ],
+    "sensitive_findings": null,
+    "vault_candidates": null,
+    "notes": [
+      "Codex preview uses neuDrive's deterministic local inventory mapping; live agent semantic scan is skipped by default."
+    ],
+    "next_command": "neu import codex"
+  }
+}

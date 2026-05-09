@@ -1,0 +1,13 @@
+{
+  "version": "neudrive.local_platform_preview_task/v1",
+  "job_id": "3dc1de07-cf9b-4597-b923-c489f10dc508",
+  "platform": "claude-code",
+  "display_name": "Claude Code",
+  "mode": "agent",
+  "state": "failed",
+  "started_at": "2026-05-09T03:09:39Z",
+  "updated_at": "2026-05-09T03:09:42Z",
+  "completed_at": "2026-05-09T03:09:42Z",
+  "duration_ms": 3151,
+  "error_message": "read /Users/yuhuiyan/.claude/skills/gstack/connect-chrome: is a directory"
+}

@@ -1,0 +1,4 @@
+# 用户偏好文件（运行时写入，不提交 git）
+# 每个用户对应一个 {username}.json 文件
+# 由 scripts/user_preferences.py 自动创建和管理
+*.json

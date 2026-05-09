@@ -1,0 +1,13 @@
+{
+  "version": "neudrive.local_platform_preview_task/v1",
+  "job_id": "46b1db07-ca3a-4fb0-8b28-49417f5e928f",
+  "platform": "codex",
+  "display_name": "Codex CLI",
+  "mode": "agent",
+  "state": "succeeded",
+  "started_at": "2026-05-09T03:09:45Z",
+  "updated_at": "2026-05-09T03:09:45Z",
+  "completed_at": "2026-05-09T03:09:45Z",
+  "duration_ms": 236,
+  "result_saved_at": "2026-05-09T03:09:45Z"
+}

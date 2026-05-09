@@ -1,0 +1,5 @@
+# bdpan-skills registry
+# format: name version path
+# 更新 skill 时，请同时更新此文件的对应行和 updated_at 日期
+# updated: 2026-03-09
+bdpan-storage 1.1.0 /apps/bdpan/bdpan-skills/bdpan-storage/

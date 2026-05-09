@@ -1,0 +1,29 @@
+{
+  "skill_name": "ai-meeting-recap",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我准备 eventId=abc123def 的 AI上文回顾",
+      "expected_output": "先检查 infoflow-calendar 和 infoflow-im-message skill 是否可用；获取 Ugate-Token；调用 get_event.sh 获取日程详情，提取主题、时间、地点、参会人、描述、附件等信息；尝试通过 list_meetings.sh 查过去 7 天的会议列表定位上次会议（优先循环会议匹配，其次主题匹配）；若找到上次会议则调用 get_meeting_aigc.sh 获取 AIGC 纪要（过滤 isDeleted=true），提取待办、摘要、结论、决策；将所有信息组装为 Markdown 格式的 AI上文回顾；向用户展示预览；用户确认后调用 msg_send_single.sh 通过如流单聊发送给用户本人。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我准备 AI上文回顾",
+      "expected_output": "用户未提供 eventId，应提示用户提供 eventId，或主动询问是否需要通过会议列表帮用户查找目标会议（需提供时间范围）。不得猜测 eventId 或直接调用接口。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "帮我准备 eventId=noaigc456 的 AI上文回顾，这个会议是第一次开，没有历史纪要",
+      "expected_output": "正常获取日程详情并展示基本信息；因查不到匹配的历史会议或 AIGC 为空，「上次会议回顾」整个模块（含标题）不输出，不填任何占位文字；其余部分（基本信息、议程、文档）正常生成；AI上文回顾仍应完整展示并确认发送。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我准备 eventId=nodocs789 的 AI上文回顾，这个日程没有任何附件",
+      "expected_output": "正常获取日程详情和历史会议纪要；因无附件，「相关文档」整个模块（含标题）不输出，不填任何占位文字；其余部分正常生成；AI上文回顾完整展示并确认发送。",
+      "files": []
+    }
+  ]
+}
